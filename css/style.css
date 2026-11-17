@@ -2006,6 +2006,16 @@ textarea:focus-visible {
   line-height: 1.7;
 }
 
+.bird-nature-credit {
+  display: block;
+  margin-top: 13px;
+  color: var(--orange-light);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+
 .bird-equipment-section {
   background: linear-gradient(180deg, rgba(14, 27, 17, .9), rgba(7, 20, 14, 1));
 }
@@ -2167,7 +2177,7 @@ textarea:focus-visible {
   display: flex;
   align-items: center;
   position: relative;
-  background: linear-gradient(90deg, rgba(5,10,15,.95), rgba(5,10,15,.68) 48%, rgba(5,10,15,.25)), url("../images/tungnath.jpeg") center/cover;
+  background: linear-gradient(90deg, rgba(5,10,15,.95), rgba(5,10,15,.68) 48%, rgba(5,10,15,.25)), url("../images/himalayan%20monal.jpeg") center/cover;
 }
 
 .bird-guide-hero::after {
