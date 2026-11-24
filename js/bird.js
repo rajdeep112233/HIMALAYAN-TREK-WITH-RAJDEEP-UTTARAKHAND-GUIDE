@@ -5,5 +5,3 @@ if (birdGuide) {
     card.setAttribute("tabindex", "0");
   });
 }
-
-
