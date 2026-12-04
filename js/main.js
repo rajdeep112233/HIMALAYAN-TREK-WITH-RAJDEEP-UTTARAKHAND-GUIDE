@@ -111,26 +111,249 @@ if (videoModal) {
 }
 
 const galleryItems = [
-  { src: "images/chandrashila.jpeg", alt: "Mountain trail photograph associated with the Chopta–Tungnath–Chandrashila trek", title: "Chandrashila Trek", location: "Exact photo location to be confirmed", category: "Himalayan Treks", categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences"], description: "A photograph from the existing trek collection. Exact photo location and date are to be confirmed.", trekKey: "chopta" },
-  { src: "images/kartik swami.jpeg", alt: "Kartik Swami trek photograph from the existing collection", title: "Kartik Swami Trek", location: "Exact photo location to be confirmed", category: "Himalayan Treks", categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"], description: "A photograph associated with the Kartik Swami route. Exact photo location and date are to be confirmed.", trekKey: "kartik" },
-  { src: "images/kedarnath.jpeg", alt: "Kedarnath trek photograph from the existing collection", title: "Kedarnath Trek", location: "Exact photo location to be confirmed", category: "Himalayan Treks", categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"], description: "A photograph associated with the Kedarnath route. Exact photo location and date are to be confirmed.", trekKey: "kedarnath" },
-  { src: "images/badhanitaal.jpeg", alt: "Badhani Tal landscape photograph from the existing collection", title: "Badhani Tal", location: "Exact photo location to be confirmed", category: "Mountain Landscapes", categories: ["Himalayan Treks", "Mountain Landscapes", "Wildlife and Nature", "Camping and Trekking Experiences"], description: "A landscape photograph associated with Badhani Tal. Exact photo location and date are to be confirmed.", trekKey: "badhani" },
-  { src: "images/madhyameshwar.jpeg", alt: "Madhyamaheshwar trek landscape photograph from the existing collection", title: "Madhyamaheshwar Trek", location: "Exact photo location to be confirmed", category: "Himalayan Treks", categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"], description: "A photograph associated with the Madhyamaheshwar route. Exact photo location and date are to be confirmed.", trekKey: "madhy" },
-  { src: "images/triyuginarayan.jpeg", alt: "Triyuginarayan trek photograph from the existing collection", title: "Triyuginarayan Trek", location: "Exact photo location to be confirmed", category: "Himalayan Treks", categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"], description: "A photograph associated with the Triyuginarayan route. Exact photo location and date are to be confirmed.", trekKey: "triyu" },
-  { src: "images/tungnath.jpeg", alt: "Tungnath mountain and trail photograph from the existing collection", title: "Tungnath Trail", location: "Exact photo location to be confirmed", category: "Mountain Landscapes", categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences"], description: "A mountain photograph from the existing trekking collection. Exact photo location and date are to be confirmed.", trekKey: "chopta" },
-  { src: "images/Rajdeep.jpeg", alt: "Photograph of Rajdeep from the existing website collection", title: "Rajdeep", location: "Exact photo location to be confirmed", category: "Himalayan Treks", categories: ["Himalayan Treks", "Camping and Trekking Experiences"], description: "A guide photograph from the existing website collection. Exact photo location and date are to be confirmed." },
-  { src: "images/rajdeep-portrait.jpeg", alt: "Portrait photograph of Rajdeep from the existing website collection", title: "Rajdeep", location: "Exact photo location to be confirmed", category: "Himalayan Treks", categories: ["Himalayan Treks", "Camping and Trekking Experiences"], description: "A guide portrait from the existing website collection. Exact photo location and date are to be confirmed." },
-  { src: "images/deoriatal.jpeg", alt: "Deoriatal trek landscape photograph from the existing collection", title: "Deoriatal Trek", location: "Exact photo location to be confirmed", category: "Mountain Landscapes", categories: ["Himalayan Treks", "Mountain Landscapes", "Wildlife and Nature", "Camping and Trekking Experiences"], description: "A photograph associated with the Deoriatal route. Exact photo location and date are to be confirmed.", trekKey: "deoriatal" },
-  { src: "images/golu.jpeg", alt: "Rajdeep standing near a mountain shelter on the Kartik Swami Trek", title: "Rajdeep at Kartik Swami", location: "Exact photo location to be confirmed", category: "Camping and Trekking Experiences", categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"], description: "A photograph from the Kartik Swami trekking collection. Exact photo location and date are to be confirmed." },
-  { src: "images/kkkk.jpeg", alt: "Himalayan landscape photograph from the existing collection", title: "Mountain Landscape", location: "Exact photo location to be confirmed", category: "Mountain Landscapes", categories: ["Mountain Landscapes", "Wildlife and Nature", "Camping and Trekking Experiences"], description: "A landscape photograph from the existing collection. Exact location and date are to be confirmed." },
-  { src: "images/aerial insectivores.jpeg", alt: "Cliff Swallow (Petrochelidon pyrrhonota) nesting on a rocky wall", title: "Cliff Swallow", location: "Exact photo location to be confirmed", category: "Bird Watching", categories: ["Bird Watching", "Wildlife and Nature"], description: "Scientific name: Petrochelidon pyrrhonota. Exact photo location and date are to be confirmed." },
-  { src: "images/bird that live in bushes.jpeg", alt: "Northern Cardinal (Cardinalis cardinalis) among green leaves", title: "Northern Cardinal", location: "Exact photo location to be confirmed", category: "Bird Watching", categories: ["Bird Watching", "Wildlife and Nature"], description: "Scientific name: Cardinalis cardinalis. Exact photo location and date are to be confirmed." },
-  { src: "images/bird that live in tree.jpeg", alt: "Mourning Dove (Zenaida macroura) at a nest with chicks", title: "Mourning Dove", location: "Exact photo location to be confirmed", category: "Bird Watching", categories: ["Bird Watching", "Wildlife and Nature"], description: "Scientific name: Zenaida macroura. Exact photo location and date are to be confirmed." },
-  { src: "images/birds of prey.jpeg", alt: "Peregrine Falcon (Falco peregrinus) flying in search of prey", title: "Peregrine Falcon", location: "Exact photo location to be confirmed", category: "Bird Watching", categories: ["Bird Watching", "Wildlife and Nature"], description: "Scientific name: Falco peregrinus. Exact photo location and date are to be confirmed." },
-  { src: "images/ground-foraging birds.jpeg", alt: "Grey Partridge (Perdix perdix) flock foraging in snow", title: "Grey Partridge", location: "Exact photo location to be confirmed", category: "Bird Watching", categories: ["Bird Watching", "Wildlife and Nature"], description: "Scientific name: Perdix perdix. Exact photo location and date are to be confirmed." },
-  { src: "images/himalayan monal.jpeg", alt: "Himalayan Monal (Lophophorus impejanus) flying against a dark background", title: "Himalayan Monal", location: "Exact photo location to be confirmed", category: "Bird Watching", categories: ["Bird Watching", "Wildlife and Nature"], description: "Scientific name: Lophophorus impejanus. Exact photo location and date are to be confirmed." },
-  { src: "images/water birds.jpeg", alt: "Mute Swan (Cygnus olor) swimming in water", title: "Mute Swan", location: "Exact photo location to be confirmed", category: "Bird Watching", categories: ["Bird Watching", "Wildlife and Nature"], description: "Scientific name: Cygnus olor. Exact photo location and date are to be confirmed." },
-  { src: "images/chandrabadhani temple.jpeg", alt: "Chandrabadni trek and temple photograph from the existing collection", title: "Chandrabadni Trek", location: "Exact photo location to be confirmed", category: "Himalayan Treks", categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"], description: "A photograph associated with the Chandrabadni route. Exact photo location and date are to be confirmed.", trekKey: "chandrabadhni" }
+  {
+    src: "images/chandrashila.jpeg",
+    alt: "Mountain trail photograph associated with the Chopta–Tungnath–Chandrashila trek",
+    title: "Chandrashila Trek",
+    location: "Exact photo location to be confirmed",
+    category: "Himalayan Treks",
+    categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences"],
+    description: "A photograph from the existing trek collection. Exact photo location and date are to be confirmed.",
+    trekKey: "chopta"
+  },
+  {
+    src: "images/kartik swami.jpeg",
+    alt: "Kartik Swami trek photograph from the existing collection",
+    title: "Kartik Swami Trek",
+    location: "Exact photo location to be confirmed",
+    category: "Himalayan Treks",
+    categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
+    description: "A photograph associated with the Kartik Swami route. Exact photo location and date are to be confirmed.",
+    trekKey: "kartik"
+  },
+  {
+    src: "images/kedarnath.jpeg",
+    alt: "Kedarnath trek photograph from the existing collection",
+    title: "Kedarnath Trek",
+    location: "Exact photo location to be confirmed",
+    category: "Himalayan Treks",
+    categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
+    description: "A photograph associated with the Kedarnath route. Exact photo location and date are to be confirmed.",
+    trekKey: "kedarnath"
+  },
+  {
+    src: "images/badhanitaal.jpeg",
+    alt: "Badhani Tal landscape photograph from the existing collection",
+    title: "Badhani Tal",
+    location: "Exact photo location to be confirmed",
+    category: "Mountain Landscapes",
+    categories: ["Himalayan Treks", "Mountain Landscapes", "Wildlife and Nature", "Camping and Trekking Experiences"],
+    description: "A landscape photograph associated with Badhani Tal. Exact photo location and date are to be confirmed.",
+    trekKey: "badhani"
+  },
+  {
+    src: "images/madhyameshwar.jpeg",
+    alt: "Madhyamaheshwar trek landscape photograph from the existing collection",
+    title: "Madhyamaheshwar Trek",
+    location: "Exact photo location to be confirmed",
+    category: "Himalayan Treks",
+    categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
+    description: "A photograph associated with the Madhyamaheshwar route. Exact photo location and date are to be confirmed.",
+    trekKey: "madhy"
+  },
+  {
+    src: "images/triyuginarayan.jpeg",
+    alt: "Triyuginarayan trek photograph from the existing collection",
+    title: "Triyuginarayan Trek",
+    location: "Exact photo location to be confirmed",
+    category: "Himalayan Treks",
+    categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
+    description: "A photograph associated with the Triyuginarayan route. Exact photo location and date are to be confirmed.",
+    trekKey: "triyu"
+  },
+  {
+    src: "images/tungnath.jpeg",
+    alt: "Tungnath mountain and trail photograph from the existing collection",
+    title: "Tungnath Trail",
+    location: "Exact photo location to be confirmed",
+    category: "Mountain Landscapes",
+    categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences"],
+    description: "A mountain photograph from the existing trekking collection. Exact photo location and date are to be confirmed.",
+    trekKey: "chopta"
+  },
+  {
+    src: "images/Rajdeep.jpeg",
+    alt: "Photograph of Rajdeep from the existing website collection",
+    title: "Rajdeep",
+    location: "Exact photo location to be confirmed",
+    category: "Himalayan Treks",
+    categories: ["Himalayan Treks", "Camping and Trekking Experiences"],
+    description: "A guide photograph from the existing website collection. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/rajdeep-portrait.jpeg",
+    alt: "Portrait photograph of Rajdeep from the existing website collection",
+    title: "Rajdeep",
+    location: "Exact photo location to be confirmed",
+    category: "Himalayan Treks",
+    categories: ["Himalayan Treks", "Camping and Trekking Experiences"],
+    description: "A guide portrait from the existing website collection. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/deoriatal.jpeg",
+    alt: "Deoriatal trek landscape photograph from the existing collection",
+    title: "Deoriatal Trek",
+    location: "Exact photo location to be confirmed",
+    category: "Mountain Landscapes",
+    categories: ["Himalayan Treks", "Mountain Landscapes", "Wildlife and Nature", "Camping and Trekking Experiences"],
+    description: "A photograph associated with the Deoriatal route. Exact photo location and date are to be confirmed.",
+    trekKey: "deoriatal"
+  },
+  {
+    src: "images/golu.jpeg",
+    alt: "Rajdeep standing near a mountain shelter on the Kartik Swami Trek",
+    title: "Rajdeep at Kartik Swami",
+    location: "Exact photo location to be confirmed",
+    category: "Camping and Trekking Experiences",
+    categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
+    description: "A photograph from the Kartik Swami trekking collection. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/kkkk.jpeg",
+    alt: "Himalayan landscape photograph from the existing collection",
+    title: "Mountain Landscape",
+    location: "Exact photo location to be confirmed",
+    category: "Mountain Landscapes",
+    categories: ["Mountain Landscapes", "Wildlife and Nature", "Camping and Trekking Experiences"],
+    description: "A landscape photograph from the existing collection. Exact location and date are to be confirmed."
+  },
+  {
+    src: "images/aerial insectivores.jpeg",
+    alt: "Cliff Swallow (Petrochelidon pyrrhonota) nesting on a rocky wall",
+    title: "Cliff Swallow",
+    location: "Exact photo location to be confirmed",
+    category: "Bird Watching",
+    categories: ["Bird Watching", "Wildlife and Nature"],
+    description: "Scientific name: Petrochelidon pyrrhonota. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/bird that live in bushes.jpeg",
+    alt: "Northern Cardinal (Cardinalis cardinalis) among green leaves",
+    title: "Northern Cardinal",
+    location: "Exact photo location to be confirmed",
+    category: "Bird Watching",
+    categories: ["Bird Watching", "Wildlife and Nature"],
+    description: "Scientific name: Cardinalis cardinalis. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/bird that live in tree.jpeg",
+    alt: "Mourning Dove (Zenaida macroura) at a nest with chicks",
+    title: "Mourning Dove",
+    location: "Exact photo location to be confirmed",
+    category: "Bird Watching",
+    categories: ["Bird Watching", "Wildlife and Nature"],
+    description: "Scientific name: Zenaida macroura. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/birds of prey.jpeg",
+    alt: "Peregrine Falcon (Falco peregrinus) flying in search of prey",
+    title: "Peregrine Falcon",
+    location: "Exact photo location to be confirmed",
+    category: "Bird Watching",
+    categories: ["Bird Watching", "Wildlife and Nature"],
+    description: "Scientific name: Falco peregrinus. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/ground-foraging birds.jpeg",
+    alt: "Grey Partridge (Perdix perdix) flock foraging in snow",
+    title: "Grey Partridge",
+    location: "Exact photo location to be confirmed",
+    category: "Bird Watching",
+    categories: ["Bird Watching", "Wildlife and Nature"],
+    description: "Scientific name: Perdix perdix. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/himalayan monal.jpeg",
+    alt: "Himalayan Monal (Lophophorus impejanus) flying against a dark background",
+    title: "Himalayan Monal",
+    location: "Exact photo location to be confirmed",
+    category: "Bird Watching",
+    categories: ["Bird Watching", "Wildlife and Nature"],
+    description: "Scientific name: Lophophorus impejanus. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/water birds.jpeg",
+    alt: "Mute Swan (Cygnus olor) swimming in water",
+    title: "Mute Swan",
+    location: "Exact photo location to be confirmed",
+    category: "Bird Watching",
+    categories: ["Bird Watching", "Wildlife and Nature"],
+    description: "Scientific name: Cygnus olor. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/chandrabadhani temple.jpeg",
+    alt: "Chandrabadni trek and temple photograph from the existing collection",
+    title: "Chandrabadni Trek",
+    location: "Exact photo location to be confirmed",
+    category: "Himalayan Treks",
+    categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
+    description: "A photograph associated with the Chandrabadni route. Exact photo location and date are to be confirmed.",
+    trekKey: "chandrabadhni"
+  },
+  {
+    src: "images/WhatsApp Image 2026-12-03 at 02.09.13.jpeg",
+    alt: "Snow-covered Himalayan peaks glowing in the evening light above forested hills",
+    title: "Himalayan Peaks at Sunset",
+    location: "Exact photo location to be confirmed",
+    category: "Mountain Landscapes",
+    categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences"],
+    description: "A Himalayan mountain view in warm evening light. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/WhatsApp Image 2026-12-03 at 02.09.14.jpeg",
+    alt: "A hiker walking along a stone path through a green forest",
+    title: "A Quiet Forest Walk",
+    location: "Exact photo location to be confirmed",
+    category: "Camping and Trekking Experiences",
+    categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Wildlife and Nature"],
+    description: "A moment on a forest trail. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/WhatsApp Image 2026-12-03 at 02.09.14 (1).jpeg",
+    alt: "A group of hikers gathered together on a forest trail",
+    title: "Forest Trail Group",
+    location: "Exact photo location to be confirmed",
+    category: "Camping and Trekking Experiences",
+    categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
+    description: "A group portrait from a forest outing. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/WhatsApp Image 2026-12-03 at 02.09.14 (2).jpeg",
+    alt: "A larger group of hikers posing together in a forest clearing",
+    title: "Together in the Forest",
+    location: "Exact photo location to be confirmed",
+    category: "Camping and Trekking Experiences",
+    categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
+    description: "A group photograph from a forest trek. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/WhatsApp Image 2026-12-03 at 02.09.16.jpeg",
+    alt: "A hiker carrying a camera on a forest road",
+    title: "On the Forest Road",
+    location: "Exact photo location to be confirmed",
+    category: "Camping and Trekking Experiences",
+    categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Wildlife and Nature"],
+    description: "A hiker with a camera on a forest road. Exact photo location and date are to be confirmed."
+  },
+  {
+    src: "images/WhatsApp Image 2026-12-03 at 02.09.19.jpeg",
+    alt: "A trekker preparing food over a campfire in the forest",
+    title: "A Meal by the Campfire",
+    location: "Exact photo location to be confirmed",
+    category: "Camping and Trekking Experiences",
+    categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
+    description: "A campfire cooking moment during an outdoor trip. Exact photo location and date are to be confirmed."
+  }
 ];
 
 const galleryImageDimensions = {
@@ -153,7 +376,13 @@ const galleryImageDimensions = {
   "images/ground-foraging birds.jpeg": [640, 457],
   "images/himalayan monal.jpeg": [736, 552],
   "images/water birds.jpeg": [1280, 853],
-  "images/chandrabadhani temple.jpeg": [1076, 1172]
+  "images/chandrabadhani temple.jpeg": [1076, 1172],
+  "images/WhatsApp Image 2026-12-03 at 02.09.13.jpeg": [1088, 1445],
+  "images/WhatsApp Image 2026-12-03 at 02.09.14.jpeg": [1200, 1599],
+  "images/WhatsApp Image 2026-12-03 at 02.09.14 (1).jpeg": [1280, 719],
+  "images/WhatsApp Image 2026-12-03 at 02.09.14 (2).jpeg": [1280, 719],
+  "images/WhatsApp Image 2026-12-03 at 02.09.16.jpeg": [1072, 1467],
+  "images/WhatsApp Image 2026-12-03 at 02.09.19.jpeg": [3072, 4080]
 };
 
 const galleryModal = document.getElementById("galleryModal");
