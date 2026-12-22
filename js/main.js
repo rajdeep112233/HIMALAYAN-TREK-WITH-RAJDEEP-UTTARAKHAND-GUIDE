@@ -394,7 +394,6 @@ const galleryNext = document.getElementById("galleryNext");
 const masonryGallery = document.getElementById("masonryGallery");
 const galleryFilterButtons = Array.from(document.querySelectorAll(".filter-btn"));
 const galleryViewerTitle = document.getElementById("galleryViewerTitle");
-const galleryLocation = document.getElementById("galleryLocation");
 const galleryCategory = document.getElementById("galleryCategory");
 const galleryDescription = document.getElementById("galleryDescription");
 const gallerySection = masonryGallery?.closest(".gallery-premium");
@@ -452,7 +451,6 @@ function renderGalleryCards(filter = "All") {
         <figcaption class="masonry-caption">
           <span class="masonry-tag">${item.category}</span>
           <strong>${item.title}</strong>
-          <small>${item.location}</small>
           ${item.trekKey ? `<span class="masonry-card-links"><a href="treks.html?trek=${encodeURIComponent(item.trekKey)}">View trek details</a><a href="booking.html?trek=${encodeURIComponent(item.trekKey)}">Book this trek</a></span>` : ""}
         </figcaption>
       </figure>
@@ -498,7 +496,6 @@ function updateLightboxImage() {
   }
   galleryCounter.textContent = `${lightboxIndex + 1} / ${filteredGalleryItems.length}`;
   if (galleryViewerTitle) galleryViewerTitle.textContent = activeImage.title;
-  if (galleryLocation) galleryLocation.textContent = activeImage.location;
   if (galleryCategory) galleryCategory.textContent = activeImage.category;
   if (galleryDescription) {
     galleryDescription.textContent = activeImage.description;
