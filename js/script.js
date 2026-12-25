@@ -128,8 +128,8 @@ const galleryItems = [
   { src: "images/treks/madhyameshwar.jpeg", alt: "Madhyameshwar valley trail", title: "Madhyameshwar", categories: ["Nature", "Villages", "Trekking"] },
   { src: "images/treks/triyuginarayan.jpeg", alt: "Triyuginarayan sacred valley", title: "Triyuginarayan", categories: ["Villages", "Mountains", "Nature"] },
   { src: "images/treks/tungnath.jpeg", alt: "Tungnath alpine trail", title: "Tungnath", categories: ["Trekking", "Mountains", "Birds"] },
-  { src: "images/hero/Rajdeep.jpeg", alt: "Rajdeep in the Himalayas", title: "Guide & Trails", categories: ["Wildlife", "Nature", "Birds"] },
-  { src: "images/profile/rajdeep-portrait.jpeg", alt: "Rajdeep portrait", title: "Local Story", categories: ["Villages", "Nature", "Wildlife"] },
+  { src: "images/hero/Rajdeep.jpeg", alt: "Rajdeep Prasad in the Himalayas", title: "Guide & Trails", categories: ["Wildlife", "Nature", "Birds"] },
+  { src: "images/profile/rajdeep-portrait.jpeg", alt: "Rajdeep Prasad portrait", title: "Local Story", categories: ["Villages", "Nature", "Wildlife"] },
   { src: "images/treks/deoriatal.jpeg", alt: "Deoriatal lake view", title: "Deoriatal", categories: ["Nature", "Sunrise & Sunset", "Trekking"] },
   { src: "images/birds/golu.jpeg", alt: "Birding trail in the Himalayas", title: "Birding Morning", categories: ["Birds", "Wildlife", "Nature"] },
   { src: "images/gallery/kkkk.jpeg", alt: "Himalayan valley sunrise", title: "Early Morning Glow", categories: ["Sunrise & Sunset", "Mountains", "Nature"] }
@@ -264,7 +264,7 @@ if (bookingForm && toast) {
 
     peopleInput.setCustomValidity("");
 
-    const whatsappMessage = `Hello Rajdeep, I want to book a Himalayan trek.
+    const whatsappMessage = `Hello Rajdeep Prasad, I want to book a Himalayan trek.
 
 Name: ${name}
 Phone: ${phone}

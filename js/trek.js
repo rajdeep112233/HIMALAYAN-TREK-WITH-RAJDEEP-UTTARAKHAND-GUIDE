@@ -1,7 +1,7 @@
 const treks = {
   kartik: {
     name: "Kartik Swami Trek",
-    description: "Explore the Kartik Swami Trek in Uttarakhand with Rajdeep. Review the listed trip details and confirm the route, dates and arrangements before travelling.",
+    description: "Explore the Kartik Swami Trek in Uttarakhand with Rajdeep Prasad, a Certified Naturalist & Trek Guide. Review the listed trip details and confirm the route, dates and arrangements before travelling.",
     duration: "3 Days / 2 Nights",
     difficulty: "Easy",
     price: "₹4,499 per person",
@@ -46,7 +46,7 @@ const treks = {
     transportation: "Private Vehicle",
     accommodation: "Hotel Stay",
     meals: "Breakfast and Dinner",
-    guide: "Rajdeep Kumar",
+    guide: "Rajdeep Prasad",
     experience: "2 Years",
     customization: "Available",
     inclusions: [
@@ -77,7 +77,7 @@ const treks = {
       },
       {
         question: "Is customization available?",
-        answer: "Yes. Customization is available; discuss your preferred arrangements directly with Rajdeep."
+        answer: "Yes. Customization is available; discuss your preferred arrangements directly with Rajdeep Prasad."
       },
       {
         question: "What is the difficulty level?",
@@ -91,7 +91,7 @@ const treks = {
   },
   chopta: {
     name: "Chopta–Tungnath–Chandrashila Trek",
-    description: "Explore the Chopta–Tungnath–Chandrashila Trek in Uttarakhand with Rajdeep. Confirm route conditions, dates and trip arrangements before travel.",
+    description: "Explore the Chopta–Tungnath–Chandrashila Trek in Uttarakhand with Rajdeep Prasad, a Certified Naturalist & Trek Guide. Confirm route conditions, dates and trip arrangements before travel.",
     duration: "3 days",
     difficulty: "Easy to Moderate",
     price: "₹6,999",
@@ -102,7 +102,7 @@ const treks = {
   },
   kedarnath: {
     name: "Kedarnath Trek",
-    description: "Plan a Kedarnath Trek enquiry in Uttarakhand with Rajdeep. Confirm route access, seasonal conditions, dates and arrangements before travel.",
+    description: "Plan a Kedarnath Trek enquiry in Uttarakhand with Rajdeep Prasad, a Certified Naturalist & Trek Guide. Confirm route access, seasonal conditions, dates and arrangements before travel.",
     duration: "4 days",
     difficulty: "Moderate",
     price: "₹8,499",
@@ -113,7 +113,7 @@ const treks = {
   },
   madhy: {
     name: "Madhyamaheshwar Trek",
-    description: "Explore the Madhyamaheshwar Trek in Uttarakhand with Rajdeep. Confirm route details, seasonal access, dates and arrangements before travel.",
+    description: "Explore the Madhyamaheshwar Trek in Uttarakhand with Rajdeep Prasad, a Certified Naturalist & Trek Guide. Confirm route details, seasonal access, dates and arrangements before travel.",
     duration: "3 days",
     difficulty: "Moderate",
     price: "₹6,499",
@@ -124,7 +124,7 @@ const treks = {
   },
   deoriatal: {
     name: "Deoriatal Trek",
-    description: "Plan a Deoriatal Trek enquiry in Uttarakhand with Rajdeep. Confirm the route, current access, dates and trip arrangements before travel.",
+    description: "Plan a Deoriatal Trek enquiry in Uttarakhand with Rajdeep Prasad, a Certified Naturalist & Trek Guide. Confirm the route, current access, dates and trip arrangements before travel.",
     duration: "2 days",
     difficulty: "Easy",
     price: "₹4,999",
@@ -135,7 +135,7 @@ const treks = {
   },
   badhani: {
     name: "Badhani Tal Trek",
-    description: "Explore the Badhani Tal Trek in Uttarakhand with Rajdeep. Confirm route information, access, dates and trip arrangements before travel.",
+    description: "Explore the Badhani Tal Trek in Uttarakhand with Rajdeep Prasad, a Certified Naturalist & Trek Guide. Confirm route information, access, dates and trip arrangements before travel.",
     duration: "2 days",
     difficulty: "Easy",
     price: "₹5,499",
@@ -146,7 +146,7 @@ const treks = {
   },
   triyu: {
     name: "Triyuginarayan Trek",
-    description: "Plan a Triyuginarayan Trek enquiry in Uttarakhand with Rajdeep. Confirm the route, current conditions, dates and trip arrangements before travel.",
+    description: "Plan a Triyuginarayan Trek enquiry in Uttarakhand with Rajdeep Prasad, a Certified Naturalist & Trek Guide. Confirm the route, current conditions, dates and trip arrangements before travel.",
     duration: "3 days",
     difficulty: "Easy to Moderate",
     price: "₹6,999",
@@ -157,7 +157,7 @@ const treks = {
   },
   chandrabadhni: {
     name: "Chandrabadni Trek",
-    description: "Explore the Chandrabadhni Trek in Uttarakhand with Rajdeep. Confirm route details, access, dates and trip arrangements before travel.",
+    description: "Explore the Chandrabadni Trek in Uttarakhand with Rajdeep Prasad, a Certified Naturalist & Trek Guide. Confirm route details, access, dates and trip arrangements before travel.",
     duration: "3 days",
     difficulty: "Moderate",
     price: "₹6,499",
@@ -172,7 +172,7 @@ const requestedTrek = new URLSearchParams(window.location.search).get("trek") ||
 const trek = treks[requestedTrek];
 
 if (trek) {
-  const pageTitle = `${trek.name} | Uttarakhand Trek Guide | Rajdeep | Unbound Himalayas`;
+  const pageTitle = `${trek.name} | Uttarakhand Trek Guide | Rajdeep Prasad | Unbound Himalayas`;
   const metaDescription = `${trek.description} Unbound Himalayas.`;
   const canonicalUrl = new URL(window.location.href);
   canonicalUrl.search = "";
@@ -307,7 +307,7 @@ if (trek) {
   document.getElementById("trekBookButton").href = bookingUrl;
   const trekWhatsappButton = document.getElementById("trekWhatsappButton");
   if (requestedTrek === "kartik") {
-    const whatsappMessage = `Hello Rajdeep, I would like to enquire about the Kartik Swami Trek.
+    const whatsappMessage = `Hello Rajdeep Prasad, I would like to enquire about the Kartik Swami Trek.
 
 Trek: Kartik Swami Trek
 Duration: 3 Days / 2 Nights

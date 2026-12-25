@@ -183,8 +183,8 @@ const galleryItems = [
   },
   {
     src: "images/Rajdeep.jpeg",
-    alt: "Photograph of Rajdeep from the existing website collection",
-    title: "Rajdeep",
+    alt: "Photograph of Rajdeep Prasad from the existing website collection",
+    title: "Rajdeep Prasad",
     location: "Exact photo location to be confirmed",
     category: "Himalayan Treks",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences"],
@@ -192,8 +192,8 @@ const galleryItems = [
   },
   {
     src: "images/rajdeep-portrait.jpeg",
-    alt: "Portrait photograph of Rajdeep from the existing website collection",
-    title: "Rajdeep",
+    alt: "Portrait photograph of Rajdeep Prasad from the existing website collection",
+    title: "Rajdeep Prasad",
     location: "Exact photo location to be confirmed",
     category: "Himalayan Treks",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences"],
@@ -211,8 +211,8 @@ const galleryItems = [
   },
   {
     src: "images/golu.jpeg",
-    alt: "Rajdeep standing near a mountain shelter on the Kartik Swami Trek",
-    title: "Rajdeep at Kartik Swami",
+    alt: "Rajdeep Prasad standing near a mountain shelter on the Kartik Swami Trek",
+    title: "Rajdeep Prasad at Kartik Swami",
     location: "Exact photo location to be confirmed",
     category: "Camping and Trekking Experiences",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],

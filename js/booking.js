@@ -148,7 +148,7 @@
     const priceBasisMessage = isKartik
       ? "Price basis: Per person"
       : "Price basis (per person or group), inclusions and exclusions: Details to be confirmed";
-    const whatsappMessage = `Hello Rajdeep, I would like to enquire about a trek or tour.
+    const whatsappMessage = `Hello Rajdeep Prasad, I would like to enquire about a trek or tour.
 
 Name: ${inquiry.name}
 Mobile: ${inquiry.phone}
@@ -183,7 +183,7 @@ ${consentNotice}`;
       return;
     }
 
-    bookingStatus.textContent = "WhatsApp opened with your enquiry. Review it and press Send there to contact Rajdeep. This request is not a confirmed booking; availability and final arrangements must be confirmed directly.";
+    bookingStatus.textContent = "WhatsApp opened with your enquiry. Review it and press Send there to contact Rajdeep Prasad. This request is not a confirmed booking; availability and final arrangements must be confirmed directly.";
     bookingStatus.hidden = false;
     bookingStatus.focus();
     bookingSubmit.disabled = true;
