@@ -2,13 +2,92 @@ const treks = {
   kartik: {
     name: "Kartik Swami Trek",
     description: "Explore the Kartik Swami Trek in Uttarakhand with Rajdeep. Review the listed trip details and confirm the route, dates and arrangements before travelling.",
-    duration: "2 days",
+    duration: "3 Days / 2 Nights",
     difficulty: "Easy",
-    price: "₹4,999",
+    price: "₹4,499 per person",
     width: 736,
     height: 919,
     image: "images/kartik%20swami.jpeg",
-    alt: "Kartik Swami temple and surrounding Himalayan landscape"
+    alt: "Kartik Swami temple and surrounding Himalayan landscape",
+    itinerary: [
+      {
+        title: "DAY 1 – Rishikesh to Rudraprayag / Agastyamuni",
+        details: [
+          "Pickup from Rishikesh.",
+          "Travel via Devprayag and enjoy mountain and river views.",
+          "Photography stops and meal breaks.",
+          "Hotel check-in, dinner and overnight stay."
+        ]
+      },
+      {
+        title: "DAY 2 – Kartik Swami Temple Trek",
+        details: [
+          "Breakfast at the hotel.",
+          "Drive to Kanakchauri.",
+          "Trek to Kartik Swami Temple.",
+          "Enjoy Himalayan views subject to weather.",
+          "Photography and leisure time.",
+          "Return to Kanakchauri and drive back to the hotel.",
+          "Dinner and overnight stay."
+        ]
+      },
+      {
+        title: "DAY 3 – Return to Rishikesh",
+        details: [
+          "Breakfast, hotel checkout and return journey via Devprayag.",
+          "Sightseeing and photography stops subject to available time.",
+          "Drop at the agreed location in Rishikesh."
+        ]
+      }
+    ],
+    pickup: "Rishikesh, Uttarakhand",
+    drop: "Rishikesh, Uttarakhand",
+    startingPoint: "Kanakchauri",
+    transportation: "Private Vehicle",
+    accommodation: "Hotel Stay",
+    meals: "Breakfast and Dinner",
+    guide: "Rajdeep Kumar",
+    experience: "2 Years",
+    customization: "Available",
+    inclusions: [
+      "Rishikesh pickup and drop",
+      "Private vehicle",
+      "Two nights of hotel accommodation",
+      "Two breakfasts and two dinners",
+      "Professional local trek guidance",
+      "Driver allowance"
+    ],
+    exclusions: [
+      "Lunch",
+      "Personal expenses",
+      "Transportation before and after the tour to and from Rishikesh",
+      "Pony and porter charges, if available",
+      "Special puja charges and donations",
+      "Personal travel insurance",
+      "Anything not mentioned in inclusions"
+    ],
+    faq: [
+      {
+        question: "Where does this trek start?",
+        answer: "The trek starts from Kanakchauri. Pickup and drop are arranged in Rishikesh, Uttarakhand."
+      },
+      {
+        question: "What is included in the package price?",
+        answer: "The package includes Rishikesh pickup and drop, a private vehicle, two nights of hotel accommodation, two breakfasts and two dinners, professional local trek guidance and driver allowance."
+      },
+      {
+        question: "Is customization available?",
+        answer: "Yes. Customization is available; discuss your preferred arrangements directly with Rajdeep."
+      },
+      {
+        question: "What is the difficulty level?",
+        answer: "The Kartik Swami Trek is listed as Easy."
+      },
+      {
+        question: "Does submitting a booking form confirm my reservation?",
+        answer: "No. It opens a WhatsApp enquiry. Your request is not received until you send the message, and the trek is not reserved or confirmed until arrangements are agreed directly."
+      }
+    ]
   },
   chopta: {
     name: "Chopta–Tungnath–Chandrashila Trek",
@@ -144,6 +223,75 @@ if (trek) {
   document.getElementById("trekPrice").textContent = trek.price;
   document.getElementById("trekPackagePrice").textContent = trek.price;
 
+  if (requestedTrek === "kartik") {
+    const heroPrice = document.getElementById("trekPrice").parentElement;
+    const heroPriceBasis = heroPrice?.querySelector("span");
+    if (heroPriceBasis) heroPriceBasis.textContent = "Per person.";
+
+    const startingPoint = document.querySelector(".trek-facts-grid > div:first-child strong");
+    if (startingPoint) startingPoint.textContent = trek.startingPoint;
+
+    document.getElementById("trekOverview").textContent =
+      `A ${trek.duration} Kartik Swami Trek package with pickup and drop in Rishikesh, Uttarakhand, a Kanakchauri starting point, private vehicle, hotel stay, breakfast and dinner, and local trek guidance.`;
+
+    const itineraryHeading = document.getElementById("itineraryHeading");
+    const itineraryDescription = itineraryHeading?.nextElementSibling;
+    if (itineraryDescription) {
+      itineraryDescription.textContent = `Suggested itinerary: ${trek.duration}.`;
+    }
+
+    const routeHeading = document.getElementById("routeHeading");
+    const routeOverview = routeHeading?.nextElementSibling;
+    if (routeOverview) {
+      routeOverview.textContent =
+        `Pickup: ${trek.pickup}. Trek starting point: ${trek.startingPoint}. Drop: ${trek.drop}. Transportation: ${trek.transportation}. Accommodation: ${trek.accommodation}. Meals: ${trek.meals}. Customization: ${trek.customization}.`;
+    }
+
+    const logistics = document.querySelectorAll("#logisticsHeading + .trek-logistics dd");
+    if (logistics.length >= 4) {
+      logistics[0].textContent = trek.meals;
+      logistics[1].textContent = `Two nights of ${trek.accommodation.toLowerCase()}.`;
+      logistics[2].textContent = `${trek.transportation}; pickup and drop in Rishikesh.`;
+      logistics[3].textContent =
+        `${trek.guide}; ${trek.experience} of experience.`;
+    }
+
+    const packageLists = document.querySelectorAll(
+      'section[aria-label="Package inclusions and exclusions"] .trek-detail-list'
+    );
+    if (packageLists.length >= 2) {
+      const replaceListItems = (list, items) => {
+        list.replaceChildren();
+        items.forEach((text) => {
+          const item = document.createElement("li");
+          item.textContent = text;
+          list.append(item);
+        });
+      };
+      replaceListItems(packageLists[0], trek.inclusions);
+      replaceListItems(packageLists[1], trek.exclusions);
+    }
+
+    const packagePriceLine = document.getElementById("trekPackagePrice").parentElement;
+    const priceBasis = packagePriceLine?.querySelector("span");
+    if (priceBasis) priceBasis.textContent = "Price: ₹4,499 per person.";
+
+    const priceHeading = document.getElementById("priceHeading");
+    const paymentDetails = priceHeading?.parentElement?.querySelector("p:last-of-type");
+    if (paymentDetails) {
+      paymentDetails.textContent =
+        "20% advance payment is required. The remaining 80% is payable before the tour begins. Follow the existing cancellation policies.";
+    }
+
+    const faqItems = document.querySelectorAll("#faqHeading + .trek-faq-list details");
+    trek.faq.forEach((faq, index) => {
+      const item = faqItems[index];
+      if (!item) return;
+      item.querySelector("summary").textContent = faq.question;
+      item.querySelector("p").textContent = faq.answer;
+    });
+  }
+
   const heroImage = document.getElementById("trekHeroImage");
   const galleryImage = document.getElementById("trekGalleryImage");
   heroImage.src = trek.image;
@@ -157,16 +305,41 @@ if (trek) {
 
   const bookingUrl = `booking.html?trek=${encodeURIComponent(requestedTrek)}`;
   document.getElementById("trekBookButton").href = bookingUrl;
-  document.getElementById("trekWhatsappButton").href = bookingUrl;
+  const trekWhatsappButton = document.getElementById("trekWhatsappButton");
+  if (requestedTrek === "kartik") {
+    const whatsappMessage = `Hello Rajdeep, I would like to enquire about the Kartik Swami Trek.
 
-  const dayCount = Number.parseInt(trek.duration, 10);
+Trek: Kartik Swami Trek
+Duration: 3 Days / 2 Nights
+Listed Package Price: ₹4,499 per person
+Pickup: Rishikesh, Uttarakhand
+Drop: Rishikesh, Uttarakhand
+Trek Starting Point: Kanakchauri
+Customization: Available
+
+Please share availability and final arrangements.`;
+    trekWhatsappButton.href =
+      `https://wa.me/919084738318?text=${encodeURIComponent(whatsappMessage)}`;
+    trekWhatsappButton.target = "_blank";
+    trekWhatsappButton.rel = "noopener";
+  } else {
+    trekWhatsappButton.href = bookingUrl;
+  }
+
   const itinerary = document.getElementById("trekItinerary");
+  const customItinerary = trek.itinerary;
+  const dayCount = customItinerary ? customItinerary.length : Number.parseInt(trek.duration, 10);
   for (let day = 1; day <= dayCount; day += 1) {
     const item = document.createElement("li");
     const label = document.createElement("strong");
     const detail = document.createElement("span");
-    label.textContent = `Day ${day}`;
-    detail.textContent = "Route, activities and overnight arrangements: Details to be confirmed.";
+    if (customItinerary) {
+      label.textContent = customItinerary[day - 1].title;
+      detail.textContent = customItinerary[day - 1].details.join(" ");
+    } else {
+      label.textContent = `Day ${day}`;
+      detail.textContent = "Route, activities and overnight arrangements: Details to be confirmed.";
+    }
     item.append(label, detail);
     itinerary.append(item);
   }

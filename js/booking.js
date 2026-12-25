@@ -74,11 +74,24 @@
     if (summaryType) summaryType.textContent = type || "Not selected";
     if (summaryDate) summaryDate.textContent = date || "Not selected";
     if (summaryPeople) summaryPeople.textContent = participants || "Not selected";
-    if (summaryPrice) summaryPrice.textContent = selectedOption?.dataset.price
-      ? `${selectedOption.dataset.price} (listed; basis to be confirmed)`
-      : "Details to be confirmed";
+    if (summaryPrice) {
+      if (service === "Kartik Swami Trek") {
+        summaryPrice.textContent = "₹4,499 per person";
+      } else {
+        summaryPrice.textContent = selectedOption?.dataset.price
+          ? `${selectedOption.dataset.price} (listed; basis to be confirmed)`
+          : "Details to be confirmed";
+      }
+    }
     if (summaryDuration) {
       summaryDuration.textContent = selectedOption?.dataset.duration || "Details to be confirmed";
+    }
+
+    const summaryBasis = document.getElementById("summaryBasis");
+    if (summaryBasis) {
+      summaryBasis.textContent = service === "Kartik Swami Trek"
+        ? "Price: ₹4,499 per person. No total is calculated."
+        : "Price basis (per person or group), inclusions and exclusions: Details to be confirmed. No total is calculated.";
     }
   }
 
@@ -131,6 +144,10 @@
     const selectedOption = trekSelect.selectedOptions[0];
     const listedPrice = selectedOption.dataset.price || "Details to be confirmed";
     const duration = selectedOption.dataset.duration || "Details to be confirmed";
+    const isKartik = selectedOption.value === "Kartik Swami Trek";
+    const priceBasisMessage = isKartik
+      ? "Price basis: Per person"
+      : "Price basis (per person or group), inclusions and exclusions: Details to be confirmed";
     const whatsappMessage = `Hello Rajdeep, I would like to enquire about a trek or tour.
 
 Name: ${inquiry.name}
@@ -142,7 +159,7 @@ Preferred Date: ${inquiry.date}
 Number of Participants: ${inquiry.people}
 Listed Package Price: ${listedPrice}
 Listed Duration: ${duration}
-Price basis (per person or group), inclusions and exclusions: Details to be confirmed
+${priceBasisMessage}
 Food Requirement: ${inquiry.food}
 Accommodation Required: ${inquiry.accommodation}
 Transportation Required: ${inquiry.transportation}
