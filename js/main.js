@@ -228,33 +228,6 @@ const galleryItems = [
     description: "A landscape photograph from the existing collection. Exact location and date are to be confirmed."
   },
   {
-    src: "images/aerial insectivores.jpeg",
-    alt: "Cliff Swallow (Petrochelidon pyrrhonota) nesting on a rocky wall",
-    title: "Cliff Swallow",
-    location: "Exact photo location to be confirmed",
-    category: "Bird Watching",
-    categories: ["Bird Watching", "Wildlife and Nature"],
-    description: "Scientific name: Petrochelidon pyrrhonota. Exact photo location and date are to be confirmed."
-  },
-  {
-    src: "images/bird that live in bushes.jpeg",
-    alt: "Northern Cardinal (Cardinalis cardinalis) among green leaves",
-    title: "Northern Cardinal",
-    location: "Exact photo location to be confirmed",
-    category: "Bird Watching",
-    categories: ["Bird Watching", "Wildlife and Nature"],
-    description: "Scientific name: Cardinalis cardinalis. Exact photo location and date are to be confirmed."
-  },
-  {
-    src: "images/bird that live in tree.jpeg",
-    alt: "Mourning Dove (Zenaida macroura) at a nest with chicks",
-    title: "Mourning Dove",
-    location: "Exact photo location to be confirmed",
-    category: "Bird Watching",
-    categories: ["Bird Watching", "Wildlife and Nature"],
-    description: "Scientific name: Zenaida macroura. Exact photo location and date are to be confirmed."
-  },
-  {
     src: "images/birds of prey.jpeg",
     alt: "Peregrine Falcon (Falco peregrinus) flying in search of prey",
     title: "Peregrine Falcon",
@@ -264,15 +237,6 @@ const galleryItems = [
     description: "Scientific name: Falco peregrinus. Exact photo location and date are to be confirmed."
   },
   {
-    src: "images/ground-foraging birds.jpeg",
-    alt: "Grey Partridge (Perdix perdix) flock foraging in snow",
-    title: "Grey Partridge",
-    location: "Exact photo location to be confirmed",
-    category: "Bird Watching",
-    categories: ["Bird Watching", "Wildlife and Nature"],
-    description: "Scientific name: Perdix perdix. Exact photo location and date are to be confirmed."
-  },
-  {
     src: "images/himalayan monal.jpeg",
     alt: "Himalayan Monal (Lophophorus impejanus) flying against a dark background",
     title: "Himalayan Monal",
@@ -280,15 +244,6 @@ const galleryItems = [
     category: "Bird Watching",
     categories: ["Bird Watching", "Wildlife and Nature"],
     description: "Scientific name: Lophophorus impejanus. Exact photo location and date are to be confirmed."
-  },
-  {
-    src: "images/water birds.jpeg",
-    alt: "Mute Swan (Cygnus olor) swimming in water",
-    title: "Mute Swan",
-    location: "Exact photo location to be confirmed",
-    category: "Bird Watching",
-    categories: ["Bird Watching", "Wildlife and Nature"],
-    description: "Scientific name: Cygnus olor. Exact photo location and date are to be confirmed."
   },
   {
     src: "images/chandrabadhani temple.jpeg",
