@@ -127,6 +127,7 @@
     }
 
     const inquiry = Object.fromEntries(new FormData(bookingForm).entries());
+    const promotionalConsent = inquiry.promotionalConsent === "Agreed";
     const selectedOption = trekSelect.selectedOptions[0];
     const listedPrice = selectedOption.dataset.price || "Details to be confirmed";
     const duration = selectedOption.dataset.duration || "Details to be confirmed";
@@ -146,10 +147,18 @@ Food Requirement: ${inquiry.food}
 Accommodation Required: ${inquiry.accommodation}
 Transportation Required: ${inquiry.transportation}
 Additional Requests: ${inquiry.specialRequest || "None"}
+Promotional Media Preference: ${promotionalConsent
+      ? "Yes - agrees to be contacted regarding permission to use photographs or videos"
+      : "Not selected - declined or left unchecked"}
 
 This is an enquiry only and is not a confirmed booking. Please confirm availability, final price and arrangements directly.`;
 
-    if (!submitBookingInquiry(whatsappMessage)) {
+    const consentNotice = `This promotional media preference is preliminary only. It does not grant blanket permission to publish future photographs or videos. Specific consent must be obtained before actual promotional publication.`;
+    const whatsappMessageWithConsentNotice = `${whatsappMessage}
+
+${consentNotice}`;
+
+    if (!submitBookingInquiry(whatsappMessageWithConsentNotice)) {
       bookingStatus.textContent = "WhatsApp could not be opened. Allow pop-ups for this site or contact us at +91 90847 38318.";
       bookingStatus.classList.add("is-error");
       bookingStatus.hidden = false;
