@@ -93,7 +93,8 @@ const requestedTrek = new URLSearchParams(window.location.search).get("trek") ||
 const trek = treks[requestedTrek];
 
 if (trek) {
-  const pageTitle = `${trek.name} | Uttarakhand Trek Guide | Rajdeep`;
+  const pageTitle = `${trek.name} | Uttarakhand Trek Guide | Rajdeep | Unbound Himalayas`;
+  const metaDescription = `${trek.description} Unbound Himalayas.`;
   const canonicalUrl = new URL(window.location.href);
   canonicalUrl.search = "";
   canonicalUrl.searchParams.set("trek", requestedTrek);
@@ -110,12 +111,12 @@ if (trek) {
   }
 
   document.title = pageTitle;
-  document.querySelector('meta[name="description"]')?.setAttribute("content", trek.description);
+  document.querySelector('meta[name="description"]')?.setAttribute("content", metaDescription);
   setMetaContent('meta[property="og:title"]', pageTitle);
-  setMetaContent('meta[property="og:description"]', trek.description);
+  setMetaContent('meta[property="og:description"]', metaDescription);
   setMetaContent('meta[property="og:url"]', canonicalUrl.href);
   setMetaContent('meta[name="twitter:title"]', pageTitle);
-  setMetaContent('meta[name="twitter:description"]', trek.description);
+  setMetaContent('meta[name="twitter:description"]', metaDescription);
   canonicalLink.href = canonicalUrl.href;
 
   const siteRoot = new URL("./", canonicalUrl).href;
@@ -170,7 +171,7 @@ if (trek) {
     itinerary.append(item);
   }
 } else {
-  document.title = "Trek not found | Himalayan Trek With Rajdeep";
+  document.title = "Trek not found | Unbound Himalayas";
   const notFoundDescription = "This trek page could not be identified. Return to the Uttarakhand trek collection to choose an available route.";
   document.querySelector('meta[name="description"]')?.setAttribute("content", notFoundDescription);
   document.querySelector('meta[property="og:title"]')?.setAttribute("content", document.title);

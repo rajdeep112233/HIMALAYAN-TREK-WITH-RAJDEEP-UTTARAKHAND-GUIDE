@@ -1,5 +1,5 @@
 // ==============================
-// HIMALAYAN WILDLIFE JOURNEY
+// UNBOUND HIMALAYAS
 // Main JavaScript
 // ==============================
 
