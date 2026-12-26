@@ -115,199 +115,181 @@ const galleryItems = [
     src: "images/chandrashila.jpeg",
     alt: "Mountain trail photograph associated with the Chopta–Tungnath–Chandrashila trek",
     title: "Chandrashila Trek",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Himalayan Treks",
     categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences"],
-    description: "A photograph from the existing trek collection. Exact photo location and date are to be confirmed.",
+    description: "",
     trekKey: "chopta"
   },
   {
     src: "images/kartik swami.jpeg",
-    alt: "Kartik Swami trek photograph from the existing collection",
+    alt: "Kartik Swami temple and surrounding Himalayan landscape",
     title: "Kartik Swami Trek",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Himalayan Treks",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
-    description: "A photograph associated with the Kartik Swami route. Exact photo location and date are to be confirmed.",
+    description: "",
     trekKey: "kartik"
   },
   {
     src: "images/kedarnath.jpeg",
-    alt: "Kedarnath trek photograph from the existing collection",
+    alt: "Kedarnath pilgrimage trail and Himalayan landscape",
     title: "Kedarnath Trek",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Himalayan Treks",
     categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
-    description: "A photograph associated with the Kedarnath route. Exact photo location and date are to be confirmed.",
+    description: "",
     trekKey: "kedarnath"
   },
   {
     src: "images/badhanitaal.jpeg",
-    alt: "Badhani Tal landscape photograph from the existing collection",
+    alt: "Badhani Tal lake and surrounding landscape",
     title: "Badhani Tal",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Mountain Landscapes",
     categories: ["Himalayan Treks", "Mountain Landscapes", "Wildlife and Nature", "Camping and Trekking Experiences"],
-    description: "A landscape photograph associated with Badhani Tal. Exact photo location and date are to be confirmed.",
+    description: "",
     trekKey: "badhani"
   },
   {
     src: "images/madhyameshwar.jpeg",
-    alt: "Madhyamaheshwar trek landscape photograph from the existing collection",
+    alt: "Madhyamaheshwar mountain landscape",
     title: "Madhyamaheshwar Trek",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Himalayan Treks",
     categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
-    description: "A photograph associated with the Madhyamaheshwar route. Exact photo location and date are to be confirmed.",
+    description: "",
     trekKey: "madhy"
   },
   {
     src: "images/triyuginarayan.jpeg",
-    alt: "Triyuginarayan trek photograph from the existing collection",
+    alt: "Triyuginarayan temple and mountain setting",
     title: "Triyuginarayan Trek",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Himalayan Treks",
     categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
-    description: "A photograph associated with the Triyuginarayan route. Exact photo location and date are to be confirmed.",
+    description: "",
     trekKey: "triyu"
   },
   {
     src: "images/tungnath.jpeg",
-    alt: "Tungnath mountain and trail photograph from the existing collection",
+    alt: "Tungnath mountain trail and Himalayan peaks",
     title: "Tungnath Trail",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Mountain Landscapes",
     categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences"],
-    description: "A mountain photograph from the existing trekking collection. Exact photo location and date are to be confirmed.",
+    description: "",
     trekKey: "chopta"
   },
   {
     src: "images/Rajdeep.jpeg",
-    alt: "Photograph of Rajdeep Prasad from the existing website collection",
+    alt: "Rajdeep Prasad in a Himalayan landscape",
     title: "Rajdeep Prasad",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Himalayan Treks",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences"],
-    description: "A guide photograph from the existing website collection. Exact photo location and date are to be confirmed."
+    description: ""
   },
   {
     src: "images/rajdeep-portrait.jpeg",
-    alt: "Portrait photograph of Rajdeep Prasad from the existing website collection",
+    alt: "Portrait of Rajdeep Prasad",
     title: "Rajdeep Prasad",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Himalayan Treks",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences"],
-    description: "A guide portrait from the existing website collection. Exact photo location and date are to be confirmed."
+    description: ""
   },
   {
     src: "images/deoriatal.jpeg",
-    alt: "Deoriatal trek landscape photograph from the existing collection",
+    alt: "Deoriatal lake and mountain landscape",
     title: "Deoriatal Trek",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Mountain Landscapes",
     categories: ["Himalayan Treks", "Mountain Landscapes", "Wildlife and Nature", "Camping and Trekking Experiences"],
-    description: "A photograph associated with the Deoriatal route. Exact photo location and date are to be confirmed.",
+    description: "",
     trekKey: "deoriatal"
   },
   {
     src: "images/golu.jpeg",
     alt: "Rajdeep Prasad standing near a mountain shelter on the Kartik Swami Trek",
     title: "Rajdeep Prasad at Kartik Swami",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Camping and Trekking Experiences",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
-    description: "A photograph from the Kartik Swami trekking collection. Exact photo location and date are to be confirmed."
+    description: ""
   },
   {
     src: "images/kkkk.jpeg",
-    alt: "Himalayan landscape photograph from the existing collection",
+    alt: "Himalayan mountain landscape",
     title: "Mountain Landscape",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Mountain Landscapes",
     categories: ["Mountain Landscapes", "Wildlife and Nature", "Camping and Trekking Experiences"],
-    description: "A landscape photograph from the existing collection. Exact location and date are to be confirmed."
-  },
-  {
-    src: "images/birds of prey.jpeg",
-    alt: "Peregrine Falcon (Falco peregrinus) flying in search of prey",
-    title: "Peregrine Falcon",
-    location: "Exact photo location to be confirmed",
-    category: "Bird Watching",
-    categories: ["Bird Watching", "Wildlife and Nature"],
-    description: "Scientific name: Falco peregrinus. Exact photo location and date are to be confirmed."
-  },
-  {
-    src: "images/himalayan monal.jpeg",
-    alt: "Himalayan Monal (Lophophorus impejanus) flying against a dark background",
-    title: "Himalayan Monal",
-    location: "Exact photo location to be confirmed",
-    category: "Bird Watching",
-    categories: ["Bird Watching", "Wildlife and Nature"],
-    description: "Scientific name: Lophophorus impejanus. Exact photo location and date are to be confirmed."
+    description: ""
   },
   {
     src: "images/chandrabadhani temple.jpeg",
-    alt: "Chandrabadni trek and temple photograph from the existing collection",
+    alt: "Chandrabadni temple and mountain landscape",
     title: "Chandrabadni Trek",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Himalayan Treks",
     categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
-    description: "A photograph associated with the Chandrabadni route. Exact photo location and date are to be confirmed.",
+    description: "",
     trekKey: "chandrabadhni"
   },
   {
     src: "images/WhatsApp Image 2026-12-03 at 02.09.13.jpeg",
     alt: "Snow-covered Himalayan peaks glowing in the evening light above forested hills",
     title: "Himalayan Peaks at Sunset",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Mountain Landscapes",
     categories: ["Himalayan Treks", "Mountain Landscapes", "Camping and Trekking Experiences"],
-    description: "A Himalayan mountain view in warm evening light. Exact photo location and date are to be confirmed."
+    description: ""
   },
   {
     src: "images/WhatsApp Image 2026-12-03 at 02.09.14.jpeg",
     alt: "A hiker walking along a stone path through a green forest",
     title: "A Quiet Forest Walk",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Camping and Trekking Experiences",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Wildlife and Nature"],
-    description: "A moment on a forest trail. Exact photo location and date are to be confirmed."
+    description: ""
   },
   {
     src: "images/WhatsApp Image 2026-12-03 at 02.09.14 (1).jpeg",
     alt: "A group of hikers gathered together on a forest trail",
     title: "Forest Trail Group",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Camping and Trekking Experiences",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
-    description: "A group portrait from a forest outing. Exact photo location and date are to be confirmed."
+    description: ""
   },
   {
     src: "images/WhatsApp Image 2026-12-03 at 02.09.14 (2).jpeg",
     alt: "A larger group of hikers posing together in a forest clearing",
     title: "Together in the Forest",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Camping and Trekking Experiences",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
-    description: "A group photograph from a forest trek. Exact photo location and date are to be confirmed."
+    description: ""
   },
   {
     src: "images/WhatsApp Image 2026-12-03 at 02.09.16.jpeg",
     alt: "A hiker carrying a camera on a forest road",
     title: "On the Forest Road",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Camping and Trekking Experiences",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Wildlife and Nature"],
-    description: "A hiker with a camera on a forest road. Exact photo location and date are to be confirmed."
+    description: ""
   },
   {
     src: "images/WhatsApp Image 2026-12-03 at 02.09.19.jpeg",
     alt: "A trekker preparing food over a campfire in the forest",
     title: "A Meal by the Campfire",
-    location: "Exact photo location to be confirmed",
+    location: "",
     category: "Camping and Trekking Experiences",
     categories: ["Himalayan Treks", "Camping and Trekking Experiences", "Local Villages and Himalayan Culture"],
-    description: "A campfire cooking moment during an outdoor trip. Exact photo location and date are to be confirmed."
+    description: ""
   }
 ];
 
@@ -351,6 +333,7 @@ const galleryFilterButtons = Array.from(document.querySelectorAll(".filter-btn")
 const galleryViewerTitle = document.getElementById("galleryViewerTitle");
 const galleryCategory = document.getElementById("galleryCategory");
 const galleryDescription = document.getElementById("galleryDescription");
+const galleryLocation = document.getElementById("galleryLocation");
 const gallerySection = masonryGallery?.closest(".gallery-premium");
 const galleryViewer = galleryModal?.querySelector(".gallery-viewer");
 let lastGalleryTrigger = null;
@@ -452,8 +435,15 @@ function updateLightboxImage() {
   galleryCounter.textContent = `${lightboxIndex + 1} / ${filteredGalleryItems.length}`;
   if (galleryViewerTitle) galleryViewerTitle.textContent = activeImage.title;
   if (galleryCategory) galleryCategory.textContent = activeImage.category;
+  const locationItem = galleryLocation?.closest(".gallery-meta-item");
+  if (galleryLocation && locationItem) {
+    const hasLocation = Boolean(activeImage.location);
+    galleryLocation.textContent = activeImage.location || "";
+    locationItem.hidden = !hasLocation;
+  }
   if (galleryDescription) {
-    galleryDescription.textContent = activeImage.description;
+    galleryDescription.textContent = activeImage.description || "";
+    galleryDescription.hidden = !activeImage.description;
     const detailsLink = document.getElementById("galleryTrekDetails");
     const bookLink = document.getElementById("galleryBookTrek");
     if (detailsLink && bookLink && activeImage.trekKey) {

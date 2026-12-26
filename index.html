@@ -98,14 +98,9 @@
         <div class="hero-copy">
           <div class="eyebrow">TREKS · BIRDLIFE · LOCAL STORIES</div>
           <h1>UNBOUND<br />HIMALAYAS</h1>
-          <h2>FIND YOUR WAY INTO THE HIMALAYAS</h2>
-          <div class="location">
-            <i class="fa-solid fa-location-dot"></i>
-            Rudraprayag, Uttarakhand, India
-          </div>
+          <h2>EXPLORE BEYOND BOUNDARIES.</h2>
           <p class="hero-text">
-            Discover mountain trails, quiet forests and Himalayan birdlife with
-            a local perspective from Rudraprayag, Uttarakhand, India.
+            Guided Himalayan Treks, Bird Watching and Authentic Local Experiences in Uttarakhand.
           </p>
 
           <div class="hero-actions">
@@ -337,12 +332,19 @@
             <span>POPULAR TREKS</span>
           </div>
           <div class="trek-grid">
-            <article class="trek-card">
+            <article class="trek-card kartik-trek-card">
               <img src="images/kartik%20swami.jpeg" alt="Kartik Swami temple and surrounding Himalayan landscape" width="736" height="919" loading="lazy" decoding="async" />
               <div class="trek-info">
                 <h3>Kartik Swami Trek</h3>
-                <p class="trek-card-facts"><span>3 Days / 2 Nights</span><span>Easy</span></p>
-                <p class="trek-card-start">Starting point: Kanakchauri</p>
+                <ul class="kartik-card-facts">
+                  <li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>3 Days / 2 Nights</span></li>
+                  <li><i class="fa-solid fa-person-hiking" aria-hidden="true"></i><span>Easy</span></li>
+                  <li><i class="fa-solid fa-route" aria-hidden="true"></i><span>3–3.5 km one way</span></li>
+                  <li><i class="fa-solid fa-mountain" aria-hidden="true"></i><span>3,048 m</span></li>
+                  <li><i class="fa-solid fa-calendar-days" aria-hidden="true"></i><span>Mar–Jun | Sep–Nov</span></li>
+                  <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Trek Start: Kanakchauri</span></li>
+                  <li><i class="fa-solid fa-car" aria-hidden="true"></i><span>Pickup &amp; Drop: Rishikesh</span></li>
+                </ul>
                 <strong class="trek-card-price">₹4,499 <small>per person</small></strong>
                 <div class="trek-card-actions">
                   <a class="trek-card-details" href="treks.html?trek=kartik">View Details</a>
@@ -788,11 +790,13 @@
                   </div>
                   <div class="booking-field">
                     <label for="people">Number of people <span aria-hidden="true">*</span></label>
-                    <input type="number" id="people" name="people" min="1" max="8" step="1" value="1" inputmode="numeric" required />
+                    <input type="number" id="people" name="people" min="1" step="1" value="1" inputmode="numeric" aria-describedby="peopleHint" required />
+                    <small id="peopleHint">For groups larger than 8, availability and suitable arrangements are subject to confirmation.</small>
                   </div>
                   <div class="booking-field">
                     <label for="food">Food requirement</label>
                     <select id="food" name="food">
+                      <option>Breakfast and Dinner</option>
                       <option>Not Required</option>
                       <option>Standard Meal</option>
                       <option>Vegetarian</option>
@@ -804,6 +808,7 @@
                   <div class="booking-field">
                     <label for="accommodation">Accommodation required</label>
                     <select id="accommodation" name="accommodation">
+                      <option>Two Nights Hotel Stay</option>
                       <option>Not Sure</option>
                       <option>Yes</option>
                       <option>No</option>
@@ -812,6 +817,7 @@
                   <div class="booking-field">
                     <label for="transportation">Transportation required</label>
                     <select id="transportation" name="transportation">
+                      <option>Private Vehicle</option>
                       <option>Need Advice</option>
                       <option>Yes</option>
                       <option>No</option>
@@ -821,6 +827,7 @@
                     <label for="specialRequest">Additional requests</label>
                     <textarea id="specialRequest" name="specialRequest" rows="3" placeholder="Share practical requests. Avoid sending sensitive or payment information."></textarea>
                   </div>
+                  <input type="hidden" id="experience" name="experience" value="" />
                 </div>
 
                 <div class="booking-consent">
@@ -1064,7 +1071,6 @@
         </div>
         <div class="gallery-viewer-controls">
           <span id="galleryCounter">1 / 1</span>
-          <span>Use arrows to explore</span>
         </div>
       </div>
     </div>

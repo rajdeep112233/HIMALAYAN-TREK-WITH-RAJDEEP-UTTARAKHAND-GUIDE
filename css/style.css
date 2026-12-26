@@ -171,6 +171,30 @@
   color: var(--orange-light);
 }
 
+.bird-tour-option-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.bird-tour-option-actions .small-btn {
+  min-height: 40px;
+  padding-inline: 12px;
+  font-size: .78rem;
+}
+
+.bird-image-placeholder {
+  display: grid;
+  min-height: 310px;
+  place-items: center;
+  background:
+    radial-gradient(circle at 50% 30%, rgba(215,168,74,.18), transparent 35%),
+    linear-gradient(145deg, rgba(27,73,55,.82), rgba(10,31,21,.96));
+  color: var(--orange-light);
+  font-size: 72px;
+}
+
 .equipment-category {
   margin: 26px 0 14px;
   color: var(--orange-light);
@@ -2354,7 +2378,10 @@ textarea:focus-visible {
   display: flex;
   align-items: center;
   position: relative;
-  background: linear-gradient(90deg, rgba(5,10,15,.95), rgba(5,10,15,.68) 48%, rgba(5,10,15,.25)), url("../images/himalayan%20monal.jpeg") center 38%/cover;
+  background:
+    radial-gradient(circle at 78% 30%, rgba(215,168,74,.12), transparent 32%),
+    linear-gradient(90deg, rgba(5,10,15,.95), rgba(5,10,15,.72) 48%, rgba(5,10,15,.35)),
+    #102018;
 }
 
 .bird-guide-hero::after {
@@ -2600,7 +2627,7 @@ textarea:focus-visible {
 }
 
 .gallery-viewer {
-  width: min(980px, 100%);
+  width: min(1180px, 100%);
   max-height: calc(100vh - 40px);
   padding: 22px;
   border: 1px solid var(--line);
@@ -2653,7 +2680,7 @@ textarea:focus-visible {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: min(62vh, 600px);
+  min-height: min(70vh, 720px);
   margin: 18px 0;
   overflow: hidden;
   border-radius: 8px;
@@ -2662,7 +2689,7 @@ textarea:focus-visible {
 
 .gallery-stage img {
   max-width: calc(100% - 110px);
-  max-height: min(62vh, 600px);
+  max-height: min(70vh, 720px);
   object-fit: contain;
   transform: scale(1);
   transition: transform .2s ease;
@@ -2886,6 +2913,34 @@ video-modal,
   font-size: .85rem;
 }
 
+.kartik-card-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 12px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.kartik-card-facts li {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  color: var(--soft);
+  font-size: .78rem;
+  line-height: 1.45;
+}
+
+.kartik-card-facts i {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--orange-light);
+}
+
+.kartik-card-facts li:last-child {
+  grid-column: 1 / -1;
+}
+
 .trek-card-price {
   display: flex;
   flex-direction: column;
@@ -2893,6 +2948,10 @@ video-modal,
   margin-top: auto;
   color: var(--orange-light);
   font-size: 1.25rem;
+}
+
+.trek-card-price {
+  color: #f7c76b;
 }
 
 .trek-card-price small {
@@ -2919,6 +2978,10 @@ video-modal,
   font-weight: 700;
   text-align: center;
   transition: color .2s ease, background-color .2s ease, transform .2s ease;
+}
+
+.trek-card-actions a {
+  min-width: 0;
 }
 
 .trek-card-actions a:hover {
@@ -3150,6 +3213,14 @@ video-modal,
 
   .trek-card > img {
     height: 205px;
+  }
+
+  .kartik-card-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .kartik-card-facts li:last-child {
+    grid-column: auto;
   }
 
   .trek-card-actions {
@@ -3564,6 +3635,32 @@ video-modal,
   padding-top: 4px;
 }
 
+.bird-tour-quick-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.bird-tour-quick-links a {
+  display: grid;
+  gap: 5px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(18,51,38,.58);
+}
+
+.bird-tour-quick-links strong {
+  color: var(--text);
+  font-size: .9rem;
+}
+
+.bird-tour-quick-links span {
+  color: var(--orange-light);
+  font-size: .78rem;
+}
+
 .bird-page-actions .btn-outline {
   border-color: rgba(184, 219, 226, .55);
   color: var(--soft);
@@ -3775,6 +3872,10 @@ video-modal,
 
   .bird-page-actions .btn {
     flex: 1 1 100%;
+  }
+
+  .bird-tour-quick-links {
+    grid-template-columns: 1fr;
   }
 
   .bird-home-actions {

@@ -5,6 +5,10 @@ const treks = {
     duration: "3 Days / 2 Nights",
     difficulty: "Easy",
     price: "₹4,499 per person",
+    distance: "Approx. 3–3.5 km one way",
+    roundTripDistance: "Approx. 6–7 km",
+    altitude: "3,048 m (10,000 ft)",
+    bestSeason: "March–June and September–November",
     width: 736,
     height: 919,
     image: "images/kartik%20swami.jpeg",
@@ -174,10 +178,8 @@ const trek = treks[requestedTrek];
 if (trek) {
   const pageTitle = `${trek.name} | Uttarakhand Trek Guide | Rajdeep Prasad | Unbound Himalayas`;
   const metaDescription = `${trek.description} Unbound Himalayas.`;
-  const canonicalUrl = new URL(window.location.href);
-  canonicalUrl.search = "";
+  const canonicalUrl = new URL("treks.html", "https://rajdeep112233.github.io/unboundhimalayas/");
   canonicalUrl.searchParams.set("trek", requestedTrek);
-  canonicalUrl.hash = "";
   const setMetaContent = (selector, content) => {
     const element = document.querySelector(selector);
     if (element) element.setAttribute("content", content);
@@ -196,6 +198,11 @@ if (trek) {
   setMetaContent('meta[property="og:url"]', canonicalUrl.href);
   setMetaContent('meta[name="twitter:title"]', pageTitle);
   setMetaContent('meta[name="twitter:description"]', metaDescription);
+  const previewUrl = new URL(trek.image, "https://rajdeep112233.github.io/unboundhimalayas/").href;
+  setMetaContent('meta[property="og:image"]', previewUrl);
+  setMetaContent('meta[property="og:image:alt"]', trek.alt);
+  setMetaContent('meta[name="twitter:image"]', previewUrl);
+  setMetaContent('meta[name="twitter:image:alt"]', trek.alt);
   canonicalLink.href = canonicalUrl.href;
 
   const siteRoot = new URL("./", canonicalUrl).href;
@@ -226,10 +233,18 @@ if (trek) {
   if (requestedTrek === "kartik") {
     const heroPrice = document.getElementById("trekPrice").parentElement;
     const heroPriceBasis = heroPrice?.querySelector("span");
-    if (heroPriceBasis) heroPriceBasis.textContent = "Per person.";
+    if (heroPriceBasis) heroPriceBasis.textContent =
+      "Final arrangements and inclusions confirmed during enquiry.";
 
     const startingPoint = document.querySelector(".trek-facts-grid > div:first-child strong");
     if (startingPoint) startingPoint.textContent = trek.startingPoint;
+
+    const factValues = document.querySelectorAll(".trek-facts-grid > div > strong");
+    if (factValues.length >= 6) {
+      factValues[2].textContent = trek.distance;
+      factValues[3].textContent = trek.altitude;
+      factValues[5].textContent = trek.bestSeason;
+    }
 
     document.getElementById("trekOverview").textContent =
       `A ${trek.duration} Kartik Swami Trek package with pickup and drop in Rishikesh, Uttarakhand, a Kanakchauri starting point, private vehicle, hotel stay, breakfast and dinner, and local trek guidance.`;
@@ -244,7 +259,7 @@ if (trek) {
     const routeOverview = routeHeading?.nextElementSibling;
     if (routeOverview) {
       routeOverview.textContent =
-        `Pickup: ${trek.pickup}. Trek starting point: ${trek.startingPoint}. Drop: ${trek.drop}. Transportation: ${trek.transportation}. Accommodation: ${trek.accommodation}. Meals: ${trek.meals}. Customization: ${trek.customization}.`;
+        `Pickup: ${trek.pickup}. Trek starting point: ${trek.startingPoint}. Walking distance: ${trek.distance}; round trip: ${trek.roundTripDistance}. Temple altitude: ${trek.altitude}. Drop: ${trek.drop}. Transportation: ${trek.transportation}. Accommodation: ${trek.accommodation}. Meals: ${trek.meals}. Customization: ${trek.customization}. Access and views depend on weather and trail conditions.`;
     }
 
     const logistics = document.querySelectorAll("#logisticsHeading + .trek-logistics dd");
@@ -273,8 +288,10 @@ if (trek) {
     }
 
     const packagePriceLine = document.getElementById("trekPackagePrice").parentElement;
+    document.getElementById("trekPackagePrice").textContent = "₹4,499";
     const priceBasis = packagePriceLine?.querySelector("span");
-    if (priceBasis) priceBasis.textContent = "Price: ₹4,499 per person.";
+    if (priceBasis) priceBasis.textContent =
+      "Per person · final inclusions confirmed during enquiry.";
 
     const priceHeading = document.getElementById("priceHeading");
     const paymentDetails = priceHeading?.parentElement?.querySelector("p:last-of-type");
@@ -306,29 +323,19 @@ if (trek) {
   const bookingUrl = `booking.html?trek=${encodeURIComponent(requestedTrek)}`;
   document.getElementById("trekBookButton").href = bookingUrl;
   const trekWhatsappButton = document.getElementById("trekWhatsappButton");
-  if (requestedTrek === "kartik") {
-    const whatsappMessage = `Hello Rajdeep Prasad, I would like to enquire about the Kartik Swami Trek.
+  const whatsappMessage = `Hello Rajdeep Prasad, I would like to request a detailed itinerary for the ${trek.name}.
 
-Trek: Kartik Swami Trek
-Duration: 3 Days / 2 Nights
-Listed Package Price: ₹4,499 per person
-Pickup: Rishikesh, Uttarakhand
-Drop: Rishikesh, Uttarakhand
-Trek Starting Point: Kanakchauri
-Customization: Available
-
-Please share availability and final arrangements.`;
-    trekWhatsappButton.href =
-      `https://wa.me/919084738318?text=${encodeURIComponent(whatsappMessage)}`;
-    trekWhatsappButton.target = "_blank";
-    trekWhatsappButton.rel = "noopener";
-  } else {
-    trekWhatsappButton.href = bookingUrl;
-  }
+Trek / Tour: ${trek.name}
+Duration: ${trek.duration}
+Please share the detailed itinerary, route information and package inclusions.`;
+  trekWhatsappButton.href =
+    `https://wa.me/919084738318?text=${encodeURIComponent(whatsappMessage)}`;
+  trekWhatsappButton.target = "_blank";
+  trekWhatsappButton.rel = "noopener";
 
   const itinerary = document.getElementById("trekItinerary");
   const customItinerary = trek.itinerary;
-  const dayCount = customItinerary ? customItinerary.length : Number.parseInt(trek.duration, 10);
+  const dayCount = customItinerary ? customItinerary.length : 1;
   for (let day = 1; day <= dayCount; day += 1) {
     const item = document.createElement("li");
     const label = document.createElement("strong");
@@ -337,8 +344,9 @@ Please share availability and final arrangements.`;
       label.textContent = customItinerary[day - 1].title;
       detail.textContent = customItinerary[day - 1].details.join(" ");
     } else {
-      label.textContent = `Day ${day}`;
-      detail.textContent = "Confirm the route, activities and overnight arrangements during the enquiry.";
+      label.textContent = "Detailed itinerary";
+      detail.textContent =
+        "Contact your guide for the detailed itinerary, route information and package inclusions.";
     }
     item.append(label, detail);
     itinerary.append(item);

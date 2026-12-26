@@ -7,6 +7,11 @@
   const bookingType = document.getElementById("bookingType");
   const bookingSubmit = document.getElementById("bookingSubmit");
   const newInquiry = document.getElementById("newInquiry");
+  const peopleInput = document.getElementById("people");
+  const foodSelect = document.getElementById("food");
+  const accommodationSelect = document.getElementById("accommodation");
+  const transportationSelect = document.getElementById("transportation");
+  const experienceInput = document.getElementById("experience");
   const bookingWhatsappNumber = "919084738318";
   const trekOptions = {
     kartik: "Kartik Swami Trek",
@@ -48,6 +53,7 @@
   bookingDate.min = localDateString(new Date());
 
   const requestedTrek = new URLSearchParams(window.location.search).get("trek");
+  const requestedExperience = new URLSearchParams(window.location.search).get("experience");
   if (requestedTrek && trekOptions[requestedTrek]) {
     trekSelect.value = trekOptions[requestedTrek];
   }
@@ -56,6 +62,23 @@
   } else if (trekSelect.value && trekSelect.value !== "Custom Trek / Tour") {
     bookingType.value = "Trekking";
   }
+  if (experienceInput && requestedExperience) {
+    experienceInput.value = requestedExperience;
+  }
+
+  function setServicePreferences(service) {
+    if (service === "Kartik Swami Trek") {
+      if (foodSelect) foodSelect.value = "Breakfast and Dinner";
+      if (accommodationSelect) accommodationSelect.value = "Two Nights Hotel Stay";
+      if (transportationSelect) transportationSelect.value = "Private Vehicle";
+      return;
+    }
+    if (foodSelect) foodSelect.value = "Standard Meal";
+    if (accommodationSelect) accommodationSelect.value = "Not Sure";
+    if (transportationSelect) transportationSelect.value = "Need Advice";
+  }
+
+  setServicePreferences(trekSelect.value);
 
   function updateSummary() {
     const selectedOption = trekSelect.selectedOptions[0];
@@ -75,6 +98,10 @@
     if (summaryType) summaryType.textContent = type || "Not selected";
     if (summaryDate) summaryDate.textContent = date || "Not selected";
     if (summaryPeople) summaryPeople.textContent = participants || "Not selected";
+    const summaryLargeGroup = document.getElementById("summaryLargeGroup");
+    if (summaryLargeGroup) {
+      summaryLargeGroup.hidden = Number(participants) <= 8;
+    }
     if (summaryPrice) {
       if (service === "Kartik Swami Trek") {
         summaryPrice.textContent = "₹4,499 per person";
@@ -105,6 +132,7 @@
         ? "Trekking"
         : "";
     }
+    setServicePreferences(selectedService);
     updateSummary();
   });
   bookingType.addEventListener("change", () => {
@@ -124,6 +152,10 @@
     bookingPhone.setCustomValidity("");
   });
 
+  peopleInput?.addEventListener("input", () => {
+    peopleInput.setCustomValidity("");
+  });
+
   bookingForm.addEventListener("submit", event => {
     event.preventDefault();
     bookingStatus.hidden = true;
@@ -140,6 +172,20 @@
       return;
     }
     bookingPhone.setCustomValidity("");
+
+    const participantCount = Number(peopleInput?.value);
+    if (
+      !Number.isInteger(participantCount) ||
+      participantCount < 1
+    ) {
+      peopleInput?.setCustomValidity("Enter a whole number of participants of at least 1.");
+      bookingStatus.textContent = "Enter a whole number of participants of at least 1.";
+      bookingStatus.classList.add("is-error");
+      bookingStatus.hidden = false;
+      peopleInput?.reportValidity();
+      return;
+    }
+    peopleInput?.setCustomValidity("");
 
     if (!bookingForm.checkValidity()) {
       bookingStatus.textContent = "Please complete the required fields and check your date, participant count, email address and privacy consent.";
@@ -161,6 +207,9 @@
     const listedPrice = selectedOption.dataset.price || "Details to be confirmed";
     const duration = selectedOption.dataset.duration || "Details to be confirmed";
     const isKartik = selectedOption.value === "Kartik Swami Trek";
+    const kartikDetails = isKartik
+      ? "Pickup and Drop: Rishikesh, Uttarakhand\nTrek Starting Point: Kanakchauri\n"
+      : "";
     const priceBasisMessage = isKartik
       ? "Price basis: Per person"
       : "Price basis (per person or group), inclusions and exclusions: Details to be confirmed";
@@ -173,9 +222,12 @@ Trek / Tour: ${inquiry.trek}
 Booking Type: ${inquiry.bookingType}
 Preferred Date: ${inquiry.date}
 Number of Participants: ${inquiry.people}
+${inquiry.experience ? `Birding Experience: ${inquiry.experience}\n` : ""}\
 Listed Package Price: ${listedPrice}
 Listed Duration: ${duration}
 ${priceBasisMessage}
+${Number(inquiry.people) > 8 ? "Large group enquiry: availability and suitable arrangements are subject to confirmation.\n" : ""}\
+${kartikDetails}\
 Food Requirement: ${inquiry.food}
 Accommodation Required: ${inquiry.accommodation}
 Transportation Required: ${inquiry.transportation}
@@ -220,6 +272,7 @@ ${consentNotice}`;
     bookingSubmit.innerHTML = '<i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Send WhatsApp Enquiry';
     bookingStatus.hidden = true;
     newInquiry.hidden = true;
+    setServicePreferences(trekSelect.value);
     updateSummary();
     document.getElementById("name").focus();
   });

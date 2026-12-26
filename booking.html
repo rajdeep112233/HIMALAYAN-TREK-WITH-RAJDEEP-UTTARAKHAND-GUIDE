@@ -133,12 +133,14 @@
 
               <div class="booking-field">
                 <label for="people">Number of people <span aria-hidden="true">*</span></label>
-                <input type="number" id="people" name="people" min="1" max="8" step="1" value="1" inputmode="numeric" required />
+                <input type="number" id="people" name="people" min="1" step="1" value="1" inputmode="numeric" aria-describedby="peopleHint" required />
+                <small id="peopleHint">For groups larger than 8, availability and suitable arrangements are subject to confirmation.</small>
               </div>
 
               <div class="booking-field">
                 <label for="food">Food requirement</label>
                 <select id="food" name="food">
+                  <option>Breakfast and Dinner</option>
                   <option>Not Required</option>
                   <option>Standard Meal</option>
                   <option>Vegetarian</option>
@@ -151,6 +153,7 @@
               <div class="booking-field">
                 <label for="accommodation">Accommodation required</label>
                 <select id="accommodation" name="accommodation">
+                  <option>Two Nights Hotel Stay</option>
                   <option>Not Sure</option>
                   <option>Yes</option>
                   <option>No</option>
@@ -160,6 +163,7 @@
               <div class="booking-field">
                 <label for="transportation">Transportation required</label>
                 <select id="transportation" name="transportation">
+                  <option>Private Vehicle</option>
                   <option>Need Advice</option>
                   <option>Yes</option>
                   <option>No</option>
@@ -170,6 +174,8 @@
                 <label for="specialRequest">Additional requests</label>
                 <textarea id="specialRequest" name="specialRequest" rows="3" placeholder="Share any practical requests for planning your experience. Avoid sending sensitive or payment information."></textarea>
               </div>
+
+              <input type="hidden" id="experience" name="experience" value="" />
 
             </div>
 
@@ -210,6 +216,7 @@
               <div><dt>Package price</dt><dd id="summaryPrice">Details to be confirmed</dd></div>
               <div><dt>Listed duration</dt><dd id="summaryDuration">Details to be confirmed</dd></div>
             </dl>
+            <p id="summaryLargeGroup" hidden>Large group enquiries are subject to availability and suitable arrangements.</p>
             <p id="summaryBasis">Price basis (per person or group), inclusions and exclusions: Details to be confirmed. No total is calculated.</p>
           </div>
           <span class="section-kicker">YOUR JOURNEY, IN GOOD HANDS</span>
@@ -229,6 +236,17 @@
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand footer-logo" href="index.html#home"><img class="brand-mark" src="images/himalayan.png" alt="Unbound Himalayas logo" /><span><strong>UNBOUND</strong><small>HIMALAYAS</small></span></a><p>Explore Uttarakhand's mountain trails, forests and birdlife with a local perspective.<br />Explore Beyond Boundaries.</p><div class="footer-social"><a href="https://wa.me/919084738318" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a href="index.html#booking" aria-label="Contact Rajdeep Prasad"><i class="fa-solid fa-envelope"></i></a></div></div>
+      <div class="footer-links"><h3>QUICK LINKS</h3><a href="index.html#home">Home</a><a href="index.html#about">About</a><a href="index.html#treks">Popular Treks</a><a href="index.html#gallery">Gallery</a><a href="destinations.html">Destinations</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></div>
+      <div class="footer-links"><h3>TREK COLLECTION</h3><a href="treks.html?trek=kartik">Kartik Swami Trek</a><a href="treks.html?trek=chopta">Chopta–Tungnath–Chandrashila Trek</a><a href="treks.html?trek=kedarnath">Kedarnath Trek</a><a href="treks.html?trek=madhy">Madhyamaheshwar Trek</a><a href="treks.html?trek=deoriatal">Deoriatal Trek</a><a href="treks.html?trek=badhani">Badhani Tal Trek</a><a href="treks.html?trek=triyu">Triyuginarayan Trek</a><a href="treks.html?trek=chandrabadhni">Chandrabadni Trek</a></div>
+      <div class="footer-links"><h3>PLAN YOUR TREK</h3><a href="booking.html">Booking Enquiry</a><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy Policy</a><h3 class="footer-subheading">CONTACT</h3><a href="tel:+919084738318"><i class="fa-solid fa-phone"></i> +91 90847 38318</a><a href="https://wa.me/919084738318" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Me</a></div>
+      <div class="footer-contact"><h3>FROM THE HIMALAYAS</h3><p><i class="fa-solid fa-location-dot"></i> Rudraprayag, Uttarakhand, India</p><p><i class="fa-solid fa-mountain-sun"></i> Local guide for Uttarakhand trails</p><a class="footer-book-btn" href="booking.html">START PLANNING <i class="fa-solid fa-arrow-right"></i></a></div>
+    </div>
+    <div class="container footer-bottom"><span>&copy; 2026 Unbound Himalayas. All rights reserved.</span><span>Respect the mountains. Leave no trace.</span></div>
+  </footer>
 
   <script src="js/main.js"></script>
   <script src="js/booking.js"></script>
