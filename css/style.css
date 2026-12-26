@@ -267,6 +267,25 @@ button {
   gap: 28px;
 }
 
+.plan-trip-actions {
+  margin-top: 28px;
+}
+
+.home-page main {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-page #treks { order: 1; }
+.home-page #bird-watching { order: 2; }
+.home-page #about { order: 3; }
+.home-page #whyme { order: 4; }
+.home-page #custom-tours { order: 5; }
+.home-page #gallery { order: 6; }
+.home-page #reviews { order: 7; }
+.home-page #booking { order: 8; }
+.home-page #faq { order: 9; }
+
 .page-content-grid {
   grid-template-columns: minmax(220px, .8fr) 1.2fr;
   align-items: center;

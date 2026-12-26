@@ -406,7 +406,7 @@ function renderGalleryCards(filter = "All") {
         <figcaption class="masonry-caption">
           <span class="masonry-tag">${item.category}</span>
           <strong>${item.title}</strong>
-          ${item.trekKey ? `<span class="masonry-card-links"><a href="treks.html?trek=${encodeURIComponent(item.trekKey)}">View trek details</a><a href="booking.html?trek=${encodeURIComponent(item.trekKey)}">Book this trek</a></span>` : ""}
+          ${item.trekKey ? `<span class="masonry-card-links"><a href="treks.html?trek=${encodeURIComponent(item.trekKey)}">View trek details</a><a href="booking.html?trek=${encodeURIComponent(item.trekKey)}">Booking Enquiry</a></span>` : ""}
         </figcaption>
       </figure>
     `;

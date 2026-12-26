@@ -338,7 +338,7 @@ Please share availability and final arrangements.`;
       detail.textContent = customItinerary[day - 1].details.join(" ");
     } else {
       label.textContent = `Day ${day}`;
-      detail.textContent = "Route, activities and overnight arrangements: Details to be confirmed.";
+      detail.textContent = "Confirm the route, activities and overnight arrangements during the enquiry.";
     }
     item.append(label, detail);
     itinerary.append(item);

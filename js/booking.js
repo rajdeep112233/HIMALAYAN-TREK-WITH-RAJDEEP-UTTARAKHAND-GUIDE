@@ -17,7 +17,8 @@
     badhani: "Badhani Tal Trek",
     triyu: "Triyuginarayan Trek",
     chandrabadhni: "Chandrabadni Trek",
-    "bird-watching": "Bird Watching Tour"
+    "bird-watching": "Bird Watching Tour",
+    custom: "Custom Trek / Tour"
   };
   const bookingTypes = {
     "Bird Watching Tour": "Bird Watching",
@@ -106,6 +107,15 @@
     }
     updateSummary();
   });
+  bookingType.addEventListener("change", () => {
+    const selectedService = trekSelect.value;
+    const requiredType = bookingTypes[selectedService] ||
+      (selectedService && selectedService !== "Custom Trek / Tour" ? "Trekking" : "");
+    if (requiredType && bookingType.value !== requiredType) {
+      bookingType.value = requiredType;
+    }
+    updateSummary();
+  });
   bookingForm.addEventListener("input", updateSummary);
   bookingForm.addEventListener("change", updateSummary);
   updateSummary();
@@ -140,6 +150,12 @@
     }
 
     const inquiry = Object.fromEntries(new FormData(bookingForm).entries());
+    const requiredBookingType = bookingTypes[trekSelect.value] ||
+      (trekSelect.value && trekSelect.value !== "Custom Trek / Tour" ? "Trekking" : "");
+    if (requiredBookingType && bookingType.value !== requiredBookingType) {
+      bookingType.value = requiredBookingType;
+      inquiry.bookingType = requiredBookingType;
+    }
     const promotionalConsent = inquiry.promotionalConsent === "Agreed";
     const selectedOption = trekSelect.selectedOptions[0];
     const listedPrice = selectedOption.dataset.price || "Details to be confirmed";
@@ -201,7 +217,7 @@ ${consentNotice}`;
     });
     bookingPhone.setCustomValidity("");
     bookingSubmit.disabled = false;
-    bookingSubmit.innerHTML = '<i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Book via WhatsApp';
+    bookingSubmit.innerHTML = '<i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Send WhatsApp Enquiry';
     bookingStatus.hidden = true;
     newInquiry.hidden = true;
     updateSummary();
